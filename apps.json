@@ -1,0 +1,317 @@
+[
+  {
+    "id": "surasura-idol",
+    "name": "スラスラアイドル",
+    "category": "国語",
+    "url": "https://skaraigen-collab.github.io/surasura-idol/",
+    "repo": "https://github.com/skaraigen-collab/surasura-idol",
+    "questions": "ひらがな・語句音読。標準20語を1課とし1日5セット。各セットは新出4語＋前回復習4語（初回等は例外）。",
+    "review": "前回20語をシャッフルし重複なしで5分割。誤答・遅答を記録し、誤答リスト・直近3回中央値による復習。",
+    "promotion": "5セット終了でその日をロック。翌日次課へ。最終課後は最終復習。",
+    "speed": "標準★3/2/1：平均2.5/4/6秒以下かつ正答率100/85/70%以上。遅答3.5秒（設定可）。",
+    "rationale": "過去の設計会話：文字ごとに単語をまとまりで学習。教材の具体的な対応表・秒数の外部根拠は未確認。",
+    "source": "https://github.com/skaraigen-collab/surasura-idol/blob/6e3ad645475ce335567c043dd14a3ab40adab590/script.js",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "note": "Import Surasura Idol with Google login and protected cross-device sync",
+        "source": "https://github.com/skaraigen-collab/surasura-idol/commit/6e3ad645475ce335567c043dd14a3ab40adab590"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Initial commit",
+        "source": "https://github.com/skaraigen-collab/surasura-idol/commit/8b264c75ddce20c83d89875281426aba5f9470f3"
+      }
+    ]
+  },
+  {
+    "id": "surasura-star",
+    "name": "スラスラスター",
+    "category": "国語",
+    "url": "https://skaraigen-collab.github.io/surasura-star/",
+    "repo": "https://github.com/skaraigen-collab/surasura-star",
+    "questions": "カタカナ・混合読み。課ごとの指定語数または標準20語を5セットに分割。新出→前回復習の順。",
+    "review": "前回課の語をシャッフルし5分割。誤答は正解音声による学習、遅答時は再出題。",
+    "promotion": "5セット完了で当日終了、翌日次課。開始位置を設定から指定可能。",
+    "speed": "★3/2/1秒：単文字1.5/2.5/4、単語2.5/4/6、2語4/6/9、3語6/9/12、文9/13/18（課の設定が優先）。遅答2.5/3.5/6/8/12秒（設定で倍率調整）。星は平均の閾値と正答率100/85/70%。",
+    "rationale": "過去の設計会話：文字・単語・文章への段階化。公文の国語サンプルを比較検討したが、基準値の正式な対応は未確認。",
+    "source": "https://github.com/skaraigen-collab/surasura-star/blob/850e81cfb2c80be11342813c45ec37a3fc966b3d/script.js",
+    "history": [
+      {
+        "date": "2026-12-15",
+        "note": "Simplify settings to start position and clear records",
+        "source": "https://github.com/skaraigen-collab/surasura-star/commit/850e81cfb2c80be11342813c45ec37a3fc966b3d"
+      },
+      {
+        "date": "2026-12-15",
+        "note": "Allow choosing a starting lesson from settings including same-day restart",
+        "source": "https://github.com/skaraigen-collab/surasura-star/commit/58e325eb87fd50f0fa7ee4c3f0636cd49c0da92a"
+      },
+      {
+        "date": "2026-12-15",
+        "note": "Refine kana coverage, grouped vocabulary, sentence phrasing and per-question timing",
+        "source": "https://github.com/skaraigen-collab/surasura-star/commit/202fd9297621397143a90217dfd379cef6ccc340"
+      },
+      {
+        "date": "2026-12-15",
+        "note": "Replace starter curriculum with 30-day kana and mixed-reading course",
+        "source": "https://github.com/skaraigen-collab/surasura-star/commit/bc1363bf2823bd80a0e6b5b3f8830415eb862845"
+      },
+      {
+        "date": "2026-12-14",
+        "note": "Use OtoLogic fast single correct sound and raise default BGM to six percent",
+        "source": "https://github.com/skaraigen-collab/surasura-star/commit/ddf30532feb3c9b39a83bf8ff9b44c6c27a368b5"
+      },
+      {
+        "date": "2026-12-14",
+        "note": "Restore original 192 kbps katana effect without recompression",
+        "source": "https://github.com/skaraigen-collab/surasura-star/commit/38a77da82b9106b779ffb735fe2f6d805e291416"
+      }
+    ]
+  },
+  {
+    "id": "tashizan-master",
+    "name": "足し算マスター",
+    "category": "算数",
+    "url": "https://skaraigen-collab.github.io/tashizan-master/",
+    "repo": "https://github.com/skaraigen-collab/tashizan-master",
+    "questions": "Lv1〜13。通常の段階練習に加え日次チャレンジ・SUPER・STRONG・SPECIAL。チャレンジでは同じLvから表示を段階的に減らし、前のLvも復習。",
+    "review": "誤答問題を復習リストに保持。STRONGは苦手対策プールから重複を管理し、誤答最大2問＋6問。",
+    "promotion": "日次チャレンジ回数に応じて当日出題レベル・表示方法が変わる。自動進級条件の詳細は未確認。",
+    "speed": "星基準：2.7 / 3.3 / 3.8秒。チラ見表示900ms。",
+    "rationale": "マス目から暗算に移行する意図。具体的な参考教材・秒数の外部根拠は未確認。",
+    "source": "https://github.com/skaraigen-collab/tashizan-master/blob/bd2cd86ce89fbacb6c155252fae04c6fdae84ad4/script.js",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "note": "Remove BOSS and bookshelf; add private Google account sync menu",
+        "source": "https://github.com/skaraigen-collab/tashizan-master/commit/bd2cd86ce89fbacb6c155252fae04c6fdae84ad4"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Import exact latest CodePen export of Tashizan Master",
+        "source": "https://github.com/skaraigen-collab/tashizan-master/commit/3c0945870054d62959b14f1815022b0f1d6129f3"
+      },
+      {
+        "date": "2025-12-20",
+        "note": "Merge pull request #1 from skaraigen-collab/codex/collaborate-on-addition-app-development\n\nLoad both legacy and current assets on GitHub Pages",
+        "source": "https://github.com/skaraigen-collab/tashizan-master/commit/c26e7f1e17aa6b743aa180ccd16010474eafe2f5"
+      },
+      {
+        "date": "2025-12-20",
+        "note": "Load both legacy and current assets on GitHub Pages",
+        "source": "https://github.com/skaraigen-collab/tashizan-master/commit/6856d9757ec8fd2121c0519c86101a737332c8c7"
+      },
+      {
+        "date": "2025-12-20",
+        "note": "Create script.js",
+        "source": "https://github.com/skaraigen-collab/tashizan-master/commit/bc2322e57b634df09d9890cdc98025a6e3e97923"
+      },
+      {
+        "date": "2025-12-20",
+        "note": "Create style.css",
+        "source": "https://github.com/skaraigen-collab/tashizan-master/commit/c2a332f029d16bc196b59e8b2fd77ccaeb49a7fa"
+      }
+    ]
+  },
+  {
+    "id": "tashizan-boss",
+    "name": "足し算ボス",
+    "category": "算数",
+    "url": "https://skaraigen-collab.github.io/tashizan-boss/",
+    "repo": "https://github.com/skaraigen-collab/tashizan-boss",
+    "questions": "11レベル100種類。現行は8日計画、表裏50種類ずつ4日交替。各日45問（1戦15問×3）。網羅12〜13問＋重点22〜23問（Lv9/10/11の抽選重み7:7:9）＋苦手10問。",
+    "review": "通常誤答・時間超過で被弾しマス目で訂正、正解後次問。5被弾時はそのまま終了。日末に当日の誤答をマスなし再出題、誤答ならマス目へ。",
+    "promotion": "各ボス3問連続で基準秒数未満なら撃破。最大5被弾で戦闘終了。",
+    "speed": "撃破 5/4.2/3/1.8/1.2秒未満。被弾 5/5/4.2/3/1.8秒以上・誤答。",
+    "rationale": "設計会話：習得済みの足し算を高速・維持。過去案の4日180問・100種類一巡と現行8日設計は異なる。公文との比較値は外部未検証。",
+    "source": "https://github.com/skaraigen-collab/tashizan-boss/blob/689307d043d4a7cb2eb5173fd6bde3ae23379f68/script.js",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "note": "Import Tashizan BOSS with Google sign-in and revision-protected sync",
+        "source": "https://github.com/skaraigen-collab/tashizan-boss/commit/689307d043d4a7cb2eb5173fd6bde3ae23379f68"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Initial commit",
+        "source": "https://github.com/skaraigen-collab/tashizan-boss/commit/fff137597daeda18087a32dfc4cab7c12bd675a1"
+      }
+    ]
+  },
+  {
+    "id": "hikizan-zamurai",
+    "name": "引き算侍",
+    "category": "算数",
+    "url": "https://skaraigen-collab.github.io/hikizan-zamurai/",
+    "repo": "https://github.com/skaraigen-collab/hikizan-zamurai",
+    "questions": "Lv1〜14に枝番1-1/1-2、10-1/10-2、チャレンジ計16区分。日次チャレンジは基準Lvの表示あり→時間表示→マスのみ→前Lvの表示あり→暗算と段階化。",
+    "review": "前レベルの復習をチャレンジに組込む。誤答ログを維持。",
+    "promotion": "チャレンジで当日回数に応じ、基準Lvと前Lvの表示を切替。学習モードの自動進級詳細は未確認。",
+    "speed": "星基準：2.7/3.3/3.8秒。瞬間表示1.8秒。",
+    "rationale": "十のまとまり・引く順序をマス目で理解させ、徐々に視覚補助を外す設計。秒数の外部根拠は未確認。",
+    "source": "https://github.com/skaraigen-collab/hikizan-zamurai/blob/c4d9f2281487dc26051f7b2ff2001b19ff62319a/script.js",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "note": "Simplify to daily challenge and level practice; document learning and review rules in Settings",
+        "source": "https://github.com/skaraigen-collab/hikizan-zamurai/commit/c4d9f2281487dc26051f7b2ff2001b19ff62319a"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Highlight the ten-frame for subtraction from eleven or more",
+        "source": "https://github.com/skaraigen-collab/hikizan-zamurai/commit/f8867ce4c8deb3a73f37103708003ed367e7c571"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Prioritize narration and effects over background music while retaining ambient session",
+        "source": "https://github.com/skaraigen-collab/hikizan-zamurai/commit/2d804b07639309c4feb940411364b699f0cc258c"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Use tested ambient audio session to preserve BGM during live TTS",
+        "source": "https://github.com/skaraigen-collab/hikizan-zamurai/commit/848b751ead7dd2c65d816659e90d910b386ae506"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Add isolated AudioSession type comparison preserving dynamic speech synthesis",
+        "source": "https://github.com/skaraigen-collab/hikizan-zamurai/commit/d88bca52b3e782cdf511333e48111db85d47a099"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Add isolated audio diagnostic comparing media, speech synthesis and Web Audio",
+        "source": "https://github.com/skaraigen-collab/hikizan-zamurai/commit/0b347f0023b2cd64af10698d2eae5971c62612d3"
+      }
+    ]
+  },
+  {
+    "id": "hikizan-boss",
+    "name": "引き算ボス",
+    "category": "算数",
+    "url": "https://skaraigen-collab.github.io/hikizan-boss/",
+    "repo": "https://github.com/skaraigen-collab/hikizan-boss",
+    "questions": "4日180問。1戦15問、1日45問。重点41問（Lv10-1/10-2/12/13/14）は2日で一巡、その他85問は4日で一巡。同数・−10・−0を通常出題から除外。苦手13問は重点から選ぶ。日内重複なし。",
+    "review": "通常誤答・時間超過でHP−1、同じ問題を時間無制限のマス目で訂正→次問。日末に当日誤答をマスなしで復習し、誤答なら再びマス目。HP0でも訂正後に終了。",
+    "promotion": "3問連続で基準秒数未満なら撃破。HP0または規定問題数で終了。1〜5体は対応CLEAR、0体はLOSE。HP0でも最高撃破数を更新。",
+    "speed": "撃破 5/4.2/3/1.8/1.2秒未満、被弾 5/5/4.2/3/1.8秒以上・誤答。",
+    "rationale": "設計会話：単なる高速化だけでなく引き算の理解を深める。初期の誤答率が高い時期に日末復習を過度に長くしないため、都度マス目で訂正する方式を維持。",
+    "source": "https://github.com/skaraigen-collab/hikizan-boss/blob/c5b43f13ca98d69dc48084b3f6c8dee005cd2b59/script.js",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "note": "Determine Hikizan Boss results by defeated boss count",
+        "source": "https://github.com/skaraigen-collab/hikizan-boss/commit/c5b43f13ca98d69dc48084b3f6c8dee005cd2b59"
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Replace legacy superhero art with Hikizan Zamurai clear and player sprites",
+        "source": "https://github.com/skaraigen-collab/hikizan-boss/commit/0500baf18efb460b204b88fc08cdacba68c1c00c"
+      },
+      {
+        "date": "2026-12-21",
+        "note": "Host original Hikizan Boss images locally on GitHub Pages",
+        "source": "https://github.com/skaraigen-collab/hikizan-boss/commit/a06c92f11aee3ee9fd9ac150cd928b7be31c636d"
+      },
+      {
+        "date": "2026-12-18",
+        "note": "Migrate Hikizan Boss from CodePen with Google login and progress sync",
+        "source": "https://github.com/skaraigen-collab/hikizan-boss/commit/95141c0f20b0e9faa2420f5934f8bdab060f7c73"
+      },
+      {
+        "date": "2026-12-18",
+        "note": "Initial commit",
+        "source": "https://github.com/skaraigen-collab/hikizan-boss/commit/f0dba99183d0c2156ac347b87ab728cec8c8219d"
+      }
+    ]
+  },
+  {
+    "id": "tashizan-maccho",
+    "name": "足し算マッチョ",
+    "category": "算数",
+    "url": "https://skaraigen-collab.github.io/tashizan-maccho/",
+    "repo": "https://github.com/skaraigen-collab/tashizan-maccho",
+    "questions": "Lv1〜8・全15ステージ（Lv1暗算のみ、以降途中式→暗算）。7問×10セット/日。各桁で独立シャッフル、一巡まで重複なし、日跨ぎ位置保持、途中式・暗算独立。Lv2は7問ごと左右交替、Lv4は3桁結果除外、Lv7は7問中1問が2桁＋1桁、Lv8は4桁結果許容。",
+    "review": "誤答はマス目復習なし、誤答欄のみ再入力。",
+    "promotion": "1セット7問すべて誤答なし・各問題制限内で合格。各ステージ5合格で進級、Lv8暗算の合格で完了。",
+    "speed": "途中式/暗算（秒）：Lv1 −/2、Lv2 5/3、Lv3 6.5/4、Lv4 5.5/3、Lv5 7/4、Lv6 6.5/4、Lv7 7/4、Lv8 8.5/5。",
+    "rationale": "設計会話：山本塾の時間基準と実測を検討した。公式教材との対応・補正値の根拠は未確認。",
+    "source": "https://github.com/skaraigen-collab/tashizan-maccho/blob/9e6d382c8abbdc9910bb81b2a7fa3b12c655d5d6/script.js",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "note": "Use balanced persistent digit decks, end at level eight, and simplify retries",
+        "source": "https://github.com/skaraigen-collab/tashizan-maccho/commit/9e6d382c8abbdc9910bb81b2a7fa3b12c655d5d6"
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Add level one tutorial and prevent duplicate tutorial speech",
+        "source": "https://github.com/skaraigen-collab/tashizan-maccho/commit/0729fcf4cde6182eae62c7f3fd620c8a41e7b657"
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Improve tutorial audio sequence, place-value tiles, and scoped answer correction",
+        "source": "https://github.com/skaraigen-collab/tashizan-maccho/commit/ffc5d67c5c4754087d7e92da1609d650dd3495a8"
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Align tutorial tiles, remove supplemental equations and intro, attenuate background music",
+        "source": "https://github.com/skaraigen-collab/tashizan-maccho/commit/05f1e925cef63479f74f82592cbbec019b297630"
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Use Japanese stage labels and silence problem narration",
+        "source": "https://github.com/skaraigen-collab/tashizan-maccho/commit/22be8f3a9a69d5e9fd839cb26449f0bc35aad163"
+      },
+      {
+        "date": "2026-12-22",
+        "note": "Rebuild addition training into eight AC levels and animated tutorials",
+        "source": "https://github.com/skaraigen-collab/tashizan-maccho/commit/b8a0abace32afc963a42a9a41855dbb277968c95"
+      }
+    ]
+  },
+  {
+    "id": "-",
+    "name": "漢字ハンター",
+    "category": "国語",
+    "url": "https://skaraigen-collab.github.io/-/",
+    "repo": "https://github.com/skaraigen-collab/-",
+    "questions": "小1漢字全80字。新出上限5字/日、通常出題目標15字。復習優先。",
+    "review": "初回から1/7/30/90学習日目に復習。誤答は翌日再試行、日末の再テストは別枠。",
+    "promotion": "25・50・80字の到達閾値で4形態。進化判定の厳密な条件は未確認。",
+    "speed": "速度基準は未確認。",
+    "rationale": "過去の設計会話：分散学習・新出5字を検討。具体的な外部根拠は未確認。",
+    "source": "https://github.com/skaraigen-collab/-/blob/14cd2c6c27a35507a7b7f3731052a3e0794d7558/index.html",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "note": "Add Google sign-in and revision-protected cross-device learning sync",
+        "source": "https://github.com/skaraigen-collab/-/commit/14cd2c6c27a35507a7b7f3731052a3e0794d7558"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Add manual kanji start point for device migration without deleting records",
+        "source": "https://github.com/skaraigen-collab/-/commit/72314119f50a476ef6abed3c4e14d1106088475f"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Swap reveal and correct sounds; use hiragana reading buttons",
+        "source": "https://github.com/skaraigen-collab/-/commit/d754ff3d2cba717d2ff958658f202d6a4acf6222"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Simplify quest clear into full-screen monster victory animation",
+        "source": "https://github.com/skaraigen-collab/-/commit/bba17250c37050ad0a1438230fe7642839d4fa26"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Celebrate quest clears with golden reward card and evolution effects",
+        "source": "https://github.com/skaraigen-collab/-/commit/52fbc9315f889d0cfc107f96710216e96c0d2d99"
+      },
+      {
+        "date": "2026-12-11",
+        "note": "Prioritize reading reward sounds and lower background music",
+        "source": "https://github.com/skaraigen-collab/-/commit/6ef8915947a9d532297add4a0686710d33990c86"
+      }
+    ]
+  }
+]
